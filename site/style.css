@@ -9,6 +9,11 @@ header{background:#faf4e6;border-bottom:1px solid var(--rule)}nav,nav div,footer
 @media(max-width:700px){.hero-grid{grid-template-columns:1fr;gap:0;padding:1.5rem 0 1.8rem;min-height:0;text-align:center}.knight{height:clamp(164px,33vh,240px);margin-bottom:.8rem}.pitch{margin:auto}.wordmark{max-width:390px;margin:auto}.subtitle{width:72%;max-width:290px;margin:.55rem auto}.pitch p{margin:1rem auto}.guide{grid-template-columns:1fr;gap:2rem;padding-top:1.8rem}.guide dl div{grid-template-columns:42% 58%}nav div{gap:1.2rem}.note{padding-bottom:1.5rem}}
 
 .rail-preview { display: block; max-width: 370px; margin: 0 0 1.25rem; }
+.shortcut { display: block; margin-bottom: .25rem; }
+#controls { container-type: inline-size; }
+@container (max-width: 32rem) {
+  .guide dl div { grid-template-columns: 1fr; gap: .25rem; }
+}
 .rail-preview img { display: block; width: 100%; height: auto; border-radius: 4px; }
 @media (max-width: 700px) {
   .rail-preview { margin-inline: auto; }
